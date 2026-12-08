@@ -1,0 +1,3 @@
+Dari 307 pertanyaan yang Yesus ajukan dalam keempat Injil (termasuk pertanyaan di dalam perumpamaan-perumpamaan-Nya, sebagaimana dihimpun dalam kajian Injil oleh The Navigators dan Martin B. Copenhaver), sangat banyak yang sebenarnya dirancang bukan untuk menguji hafalan, melainkan untuk membuka kesadaran batin dan mendorong perubahan.
+
+Berikut adalah 33 pertanyaan terpilih yang disusun mengikuti alur siklus evaluasi klasik (Deskripsi Fakta → Perasaan & Kondisi Batin → Evaluasi Nilai → Analisis Pembelajaran → Pemulihan & Penutupan → Rencana Aksi), diterjemahkan menjadi panduan debriefing reflektif untuk menutup tahun 2026 dan menyambut 2027. Anda bisa menjawabnya secara bertahap dalam satu minggu terakhir tahun ini atau sekaligus dalam satu sesi jurnal pribadi.
