@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth" data-palette="sienna">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Debriefing Tahunan — Refleksi 33 Pertanyaan Yesus</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            serif: ['Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* =========================================================
+       Material Design 3 Expressive — Dynamic Color Design Tokens
+       ========================================================= */
+    :root,
+    html[data-palette="sienna"] {
+      --md-primary: #8C4E23;
+      --md-on-primary: #FFFFFF;
+      --md-primary-container: #FFDBC6;
+      --md-on-primary-container: #331300;
+      --md-secondary: #755846;
+      --md-secondary-container: #F5DEC9;
+      --md-on-secondary-container: #2B170A;
+      --md-tertiary: #4A6547;
+      --md-tertiary-container: #CCEBC5;
+      --md-on-tertiary-container: #082109;
+      --md-surface: #FFF8F4;
+      --md-surface-container-lowest: #FFFFFF;
+      --md-surface-container-low: #FBF1EB;
+      --md-surface-container: #F5EAE2;
+      --md-surface-container-high: #EFE2D9;
+      --md-on-surface: #221A15;
+      --md-on-surface-variant: #52443B;
+      --md-outline: #85746A;
+      --md-outline-variant: #D7C3B7;
+      --md-error: #BA1A1A;
+      --md-error-container: #FFDAD6;
+      --md-on-error-container: #410002;
+    }
+
+    html.dark[data-palette="sienna"] {
+      --md-primary: #FFB68B;
+      --md-on-primary: #522300;
+      --md-primary-container: #6E380F;
+      --md-on-primary-container: #FFDBC6;
+      --md-secondary: #E4BFA8;
+      --md-secondary-container: #5B4131;
+      --md-on-secondary-container: #FFDBC6;
+      --md-tertiary: #B0CFAA;
+      --md-tertiary-container: #334D31;
+      --md-on-tertiary-container: #CCEBC5;
+      --md-surface: #19120E;
+      --md-surface-container-lowest: #140D09;
+      --md-surface-container-low: #221A15;
+      --md-surface-container: #261E19;
+      --md-surface-container-high: #312822;
+      --md-on-surface: #F0E0D7;
+      --md-on-surface-variant: #D7C3B7;
+      --md-outline: #9F8D82;
+      --md-outline-variant: #52443B;
+      --md-error: #FFB4AB;
+      --md-error-container: #93000A;
+      --md-on-error-container: #FFDAD6;
+    }
+
+    html[data-palette="sage"] {
+      --md-primary: #36693E;
+      --md-on-primary: #FFFFFF;
+      --md-primary-container: #B7F1BA;
+      --md-on-primary-container: #002108;
+      --md-secondary: #516351;
+      --md-secondary-container: #D4E8D1;
+      --md-on-secondary-container: #0F1F11;
+      --md-tertiary: #39656C;
+      --md-tertiary-container: #BDEAF2;
+      --md-on-tertiary-container: #001F24;
+      --md-surface: #F7FBF2;
+      --md-surface-container-lowest: #FFFFFF;
+      --md-surface-container-low: #F1F5EC;
+      --md-surface-container: #EBEFE6;
+      --md-surface-container-high: #E5E9E0;
+      --md-on-surface: #181D18;
+      --md-on-surface-variant: #424940;
+      --md-outline: #727970;
+      --md-outline-variant: #C2C9BD;
+      --md-error: #BA1A1A;
+      --md-error-container: #FFDAD6;
+      --md-on-error-container: #410002;
+    }
+
+    html.dark[data-palette="sage"] {
+      --md-primary: #9CD4A0;
+      --md-on-primary: #003913;
+      --md-primary-container: #1D5128;
+      --md-on-primary-container: #B7F1BA;
+      --md-secondary: #B8CCB5;
+      --md-secondary-container: #3A4B3A;
+      --md-on-secondary-container: #D4E8D1;
+      --md-tertiary: #A1CED6;
+      --md-tertiary-container: #1F4D54;
+      --md-on-tertiary-container: #BDEAF2;
+      --md-surface: #101510;
+      --md-surface-container-lowest: #0B0F0B;
+      --md-surface-container-low: #181D18;
+      --md-surface-container: #1C211C;
+      --md-surface-container-high: #272B26;
+      --md-on-surface: #E0E4DC;
+      --md-on-surface-variant: #C2C9BD;
+      --md-outline: #8C9389;
+      --md-outline-variant: #424940;
+      --md-error: #FFB4AB;
+      --md-error-container: #93000A;
+      --md-on-error-container: #FFDAD6;
+    }
+
+    html[data-palette="indigo"] {
+      --md-primary: #4459A9;
+      --md-on-primary: #FFFFFF;
+      --md-primary-container: #DDE1FF;
+      --md-on-primary-container: #001356;
+      --md-secondary: #5A5D72;
+      --md-secondary-container: #DFE1F9;
+      --md-on-secondary-container: #171B2C;
+      --md-tertiary: #76546E;
+      --md-tertiary-container: #FFD7F3;
+      --md-on-tertiary-container: #2C1228;
+      --md-surface: #FBF8FF;
+      --md-surface-container-lowest: #FFFFFF;
+      --md-surface-container-low: #F4F2FA;
+      --md-surface-container: #EEECF4;
+      --md-surface-container-high: #E8E6EF;
+      --md-on-surface: #1B1B21;
+      --md-on-surface-variant: #46464F;
+      --md-outline: #767680;
+      --md-outline-variant: #C6C5D0;
+      --md-error: #BA1A1A;
+      --md-error-container: #FFDAD6;
+      --md-on-error-container: #410002;
+    }
+
+    html.dark[data-palette="indigo"] {
+      --md-primary: #B8C4FF;
+      --md-on-primary: #102878;
+      --md-primary-container: #2B4190;
+      --md-on-primary-container: #DDE1FF;
+      --md-secondary: #C3C5DD;
+      --md-secondary-container: #424659;
+      --md-on-secondary-container: #DFE1F9;
+      --md-tertiary: #E5BAD9;
+      --md-tertiary-container: #5C3D55;
+      --md-on-tertiary-container: #FFD7F3;
+      --md-surface: #121318;
+      --md-surface-container-lowest: #0D0E13;
+      --md-surface-container-low: #1B1B21;
+      --md-surface-container: #1F1F25;
+      --md-surface-container-high: #292930;
+      --md-on-surface: #E4E1E9;
+      --md-on-surface-variant: #C6C5D0;
+      --md-outline: #90909A;
+      --md-outline-variant: #46464F;
+      --md-error: #FFB4AB;
+      --md-error-container: #93000A;
+      --md-on-error-container: #FFDAD6;
+    }
+
+    html[data-palette="rosewood"] {
+      --md-primary: #8B4A61;
+      --md-on-primary: #FFFFFF;
+      --md-primary-container: #FFD9E3;
+      --md-on-primary-container: #3A071E;
+      --md-secondary: #74565F;
+      --md-secondary-container: #FFD9E3;
+      --md-on-secondary-container: #2B151C;
+      --md-tertiary: #7C5635;
+      --md-tertiary-container: #FFDCBF;
+      --md-on-tertiary-container: #2E1500;
+      --md-surface: #FFF8F8;
+      --md-surface-container-lowest: #FFFFFF;
+      --md-surface-container-low: #FCF0F2;
+      --md-surface-container: #F6EAEC;
+      --md-surface-container-high: #F0E4E6;
+      --md-on-surface: #22191C;
+      --md-on-surface-variant: #514347;
+      --md-outline: #837377;
+      --md-outline-variant: #D5C2C6;
+      --md-error: #BA1A1A;
+      --md-error-container: #FFDAD6;
+      --md-on-error-container: #410002;
+    }
+
+    html.dark[data-palette="rosewood"] {
+      --md-primary: #FFB0C9;
+      --md-on-primary: #541D33;
+      --md-primary-container: #703349;
+      --md-on-primary-container: #FFD9E3;
+      --md-secondary: #E2BDC7;
+      --md-secondary-container: #5A3F47;
+      --md-on-secondary-container: #FFD9E3;
+      --md-tertiary: #EFBD94;
+      --md-tertiary-container: #623F20;
+      --md-on-tertiary-container: #FFDCBF;
+      --md-surface: #191114;
+      --md-surface-container-lowest: #140C0E;
+      --md-surface-container-low: #22191C;
+      --md-surface-container: #261D20;
+      --md-surface-container-high: #31282A;
+      --md-on-surface: #EFE0E3;
+      --md-on-surface-variant: #D5C2C6;
+      --md-outline: #9E8C90;
+      --md-outline-variant: #514347;
+      --md-error: #FFB4AB;
+      --md-error-container: #93000A;
+      --md-on-error-container: #FFDAD6;
+    }
+
+    :root {
+      --md-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --md-standard: cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    body {
+      background-color: var(--md-surface);
+      color: var(--md-on-surface);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+      transition: background-color 280ms var(--md-standard), color 280ms var(--md-standard);
+    }
+
+    .quote-serif {
+      font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+    }
+
+    /* M3 Expressive Surface Utilities */
+    .md-surface-lowest { background-color: var(--md-surface-container-lowest); }
+    .md-surface-low { background-color: var(--md-surface-container-low); }
+    .md-surface-container { background-color: var(--md-surface-container); }
+    .md-surface-high { background-color: var(--md-surface-container-high); }
+
+    .md-primary { background-color: var(--md-primary); color: var(--md-on-primary); }
+    .md-primary-container { background-color: var(--md-primary-container); color: var(--md-on-primary-container); }
+    .md-secondary-container { background-color: var(--md-secondary-container); color: var(--md-on-secondary-container); }
+    .md-tertiary-container { background-color: var(--md-tertiary-container); color: var(--md-on-tertiary-container); }
+
+    .md-text-primary { color: var(--md-primary); }
+    .md-text-muted { color: var(--md-on-surface-variant); }
+    .md-border-subtle { border-color: var(--md-outline-variant); }
+
+    /* M3 Expressive Spring Motion */
+    .md-press {
+      transition: transform 220ms var(--md-spring), background-color 200ms var(--md-standard), border-radius 220ms var(--md-spring), box-shadow 200ms var(--md-standard);
+    }
+    .md-press:active {
+      transform: scale(0.96);
+    }
+
+    /* M3 Expressive Text Field */
+    .md-textarea {
+      background-color: var(--md-surface-container-low);
+      color: var(--md-on-surface);
+      border: 1.5px solid transparent;
+      transition: border-color 180ms var(--md-standard), background-color 180ms var(--md-standard), box-shadow 180ms var(--md-standard);
+      field-sizing: content;
+    }
+    .md-textarea:hover {
+      background-color: var(--md-surface-container);
+    }
+    .md-textarea:focus {
+      outline: none;
+      background-color: var(--md-surface-container-lowest);
+      border-color: var(--md-primary);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--md-primary) 16%, transparent);
+    }
+    .md-textarea::placeholder {
+      color: var(--md-outline);
+    }
+
+    /* Native HTML <dialog> (W3C Open UI standard primitive) styled with M3 Expressive */
+    dialog.md-dialog {
+      background-color: var(--md-surface-container-lowest);
+      color: var(--md-on-surface);
+      border: none;
+      border-radius: 28px;
+      padding: 0;
+      max-width: 28rem;
+      width: calc(100% - 2rem);
+      max-height: 88dvh;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.28);
+      margin: auto;
+      overflow: hidden;
+    }
+    dialog.md-dialog::backdrop {
+      background: rgba(15, 12, 10, 0.52);
+      backdrop-filter: blur(4px);
+    }
+
+    .safe-pb {
+      padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px));
+    }
+    .bottom-nav-safe {
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #111111 !important;
+      }
+      .print-break-avoid {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-[100dvh]">
+
+  <!-- M3 Expressive Top App Bar -->
+  <header class="no-print sticky top-0 z-30 backdrop-blur-md border-b md-border-subtle" style="background-color: color-mix(in srgb, var(--md-surface) 88%, transparent);">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-2xl md-primary-container flex items-center justify-center shrink-0 shadow-xs">
+          <i data-lucide="book-open" class="w-5 h-5"></i>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">Debriefing Tahunan</h1>
+          <p class="text-[11px] md-text-muted truncate">33 Pertanyaan Yesus • Evaluasi Klasik</p>
+        </div>
+      </div>
+
+      <!-- M3 Expressive Connected Button Group (Desktop Nav) -->
+      <nav class="hidden md:flex items-center gap-1 md-surface-container p-1.5 rounded-full" aria-label="Navigasi utama">
+        <button type="button" data-nav="stages" class="nav-btn md-press px-4 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5">
+          <i data-lucide="layers" class="w-3.5 h-3.5"></i><span>Tahapan</span>
+        </button>
+        <button type="button" data-nav="focus" class="nav-btn md-press px-4 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i><span>Mode Fokus</span>
+        </button>
+        <button type="button" data-nav="summary" class="nav-btn md-press px-4 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i><span>Ringkasan</span>
+        </button>
+      </nav>
+
+      <!-- Compact M3 Tonal Icon Buttons -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span id="saveIndicator" class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-1 rounded-full md-tertiary-container">
+          <i data-lucide="check" class="w-3 h-3"></i><span>Tersimpan</span>
+        </span>
+        <button type="button" id="btnOpenBackup" title="Sesi, Warna & Cadangan" aria-label="Sesi, Warna dan Cadangan" class="md-press w-10 h-10 rounded-full md-surface-container flex items-center justify-center md-text-muted hover:opacity-85">
+          <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="btnToggleTheme" title="Ubah Mode Gelap/Terang" aria-label="Ubah Mode Gelap atau Terang" class="md-press w-10 h-10 rounded-full md-surface-container flex items-center justify-center md-text-muted hover:opacity-85">
+          <i data-lucide="moon" id="themeIcon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- M3 Expressive Linear Progress Track -->
+    <div class="w-full h-1 md-surface-high overflow-hidden">
+      <div id="globalProgressBar" class="h-full rounded-r-full transition-all duration-500" style="width: 0%; background-color: var(--md-primary);"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-4xl mx-auto px-4 pt-5 safe-pb md:pb-14">
+
+    <!-- M3 Expressive Hero Overview Card -->
+    <section id="overviewStrip" class="no-print mb-6 rounded-[28px] md-surface-container-low p-5 sm:p-6 shadow-xs border md-border-subtle/50" style="background-color: var(--md-surface-container-low);">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] uppercase tracking-widest font-bold md-text-primary">Progres Refleksi</span>
+            <button type="button" id="btnSessionPill" title="Ganti sesi atau tema warna" class="md-press inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full md-secondary-container">
+              <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+              <span id="activeSessionLabel">Refleksi Utama</span>
+              <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-75"></i>
+            </button>
+          </div>
+          <div class="flex items-baseline gap-2.5">
+            <span id="answeredCount" class="text-3xl sm:text-4xl font-extrabold tracking-tight tabular-nums">0</span>
+            <span class="text-sm font-medium md-text-muted">dari 33 pertanyaan terjawab</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="px-3.5 py-2 rounded-2xl md-surface-lowest text-center min-w-[74px]">
+            <p class="text-[10px] font-semibold uppercase tracking-wider md-text-muted">Sorotan</p>
+            <p class="text-base font-bold flex items-center justify-center gap-1 mt-0.5">
+              <i data-lucide="star" class="w-4 h-4 text-amber-500 fill-amber-500"></i>
+              <span id="starredCount" class="tabular-nums">0</span>
+            </p>
+          </div>
+          <!-- M3 Expressive Extended FAB -->
+          <button type="button" id="btnResumeUnanswered" class="md-press px-5 py-3.5 rounded-2xl md-primary text-sm font-semibold shadow-md hover:shadow-lg flex items-center gap-2">
+            <i data-lucide="play" class="w-4 h-4 fill-current"></i>
+            <span id="resumeBtnLabel">Mulai Refleksi</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Dynamic Color Swatches (Material You / M3 Expressive signature) -->
+      <div class="mt-4 pt-3.5 border-t md-border-subtle flex flex-wrap items-center justify-between gap-2">
+        <span class="text-[11px] font-medium md-text-muted flex items-center gap-1.5">
+          <i data-lucide="palette" class="w-3.5 h-3.5 md-text-primary"></i>
+          <span>Warna Dinamis M3:</span>
+        </span>
+        <div id="paletteSwatches" class="flex items-center gap-2"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 1: STAGES LIST VIEW -->
+    <section id="viewStages" class="space-y-5">
+      <!-- M3 Expressive Stage Pills -->
+      <div class="no-print">
+        <div id="stageTabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></div>
+      </div>
+
+      <!-- Stage Header & M3 Connected Filter Group -->
+      <div class="no-print flex flex-wrap items-end justify-between gap-3 pt-1">
+        <div id="stageHeaderMeta" class="min-w-0">
+          <h2 id="stageTitle" class="text-xl font-extrabold tracking-tight"></h2>
+          <p id="stageDesc" class="text-xs sm:text-sm md-text-muted mt-1 leading-relaxed"></p>
+        </div>
+        <div class="inline-flex items-center p-1 rounded-full md-surface-container gap-0.5 shrink-0" role="group" aria-label="Filter pertanyaan">
+          <button type="button" data-filter="all" class="filter-chip md-press px-3 py-1.5 rounded-full text-xs font-semibold">Semua</button>
+          <button type="button" data-filter="unanswered" class="filter-chip md-press px-3 py-1.5 rounded-full text-xs font-semibold">Belum</button>
+          <button type="button" data-filter="starred" class="filter-chip md-press px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1">
+            <i data-lucide="star" class="w-3 h-3"></i><span>Sorotan</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Question Cards Container -->
+      <div id="questionsContainer" class="space-y-4"></div>
+
+      <!-- Next Stage Footer -->
+      <div class="no-print flex items-center justify-between pt-4">
+        <button type="button" id="btnPrevStage" class="md-press px-4 py-2.5 rounded-full md-surface-container text-xs sm:text-sm font-semibold flex items-center gap-1.5 disabled:opacity-40">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i><span>Sebelumnya</span>
+        </button>
+        <button type="button" id="btnNextStage" class="md-press px-5 py-2.5 rounded-full md-primary text-xs sm:text-sm font-semibold shadow-sm flex items-center gap-1.5">
+          <span id="nextStageLabel">Tahap Berikutnya</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: FOCUS MODE (1 QUESTION PER SCREEN) -->
+    <section id="viewFocus" class="hidden space-y-4">
+      <div class="flex items-center justify-between gap-2 text-xs">
+        <span id="focusStageBadge" class="px-3.5 py-1.5 rounded-full md-primary-container font-semibold"></span>
+        <span id="focusCounter" class="font-bold tabular-nums px-3 py-1 rounded-full md-surface-container">1 / 33</span>
+      </div>
+
+      <div id="focusCard" class="rounded-[28px] md-surface-lowest p-5 sm:p-8 shadow-sm border md-border-subtle/40 space-y-5">
+        <div class="flex items-start justify-between gap-3">
+          <div class="space-y-2">
+            <p id="focusRef" class="text-xs font-bold uppercase tracking-widest md-text-primary"></p>
+            <blockquote id="focusQuote" class="quote-serif text-2xl sm:text-3xl leading-snug font-medium"></blockquote>
+          </div>
+          <button type="button" id="btnFocusStar" aria-label="Tandai sebagai sorotan" class="md-press w-11 h-11 rounded-2xl md-surface-container flex items-center justify-center shrink-0">
+            <i data-lucide="star" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <p id="focusPrompt" class="text-sm sm:text-base md-text-muted leading-relaxed md-surface-low p-4 rounded-2xl"></p>
+
+        <div>
+          <label for="focusTextarea" class="block text-xs font-semibold md-text-muted mb-2">Jawaban Refleksi Anda</label>
+          <textarea id="focusTextarea" rows="5" placeholder="Tuliskan dengan jujur apa yang muncul di hati dan pikiran Anda tentang perjalanan tahun ini..." class="md-textarea w-full rounded-2xl px-4 py-3.5 text-sm sm:text-base leading-relaxed resize-y min-h-[150px]"></textarea>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold md-text-muted mb-2.5">Nuansa Batin Saat Merenungkan Ini</p>
+          <div id="focusMoodChips" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between gap-2.5 pt-1">
+        <button type="button" id="btnFocusPrev" class="md-press flex-1 sm:flex-none px-5 py-3 rounded-full md-surface-container text-sm font-semibold flex items-center justify-center gap-1.5 disabled:opacity-40">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i><span>Sebelumnya</span>
+        </button>
+        <button type="button" id="btnFocusRandom" title="Lompat ke pertanyaan belum terjawab" class="md-press px-4 py-3 rounded-full md-secondary-container text-xs font-semibold flex items-center gap-1.5">
+          <i data-lucide="skip-forward" class="w-4 h-4"></i><span class="hidden sm:inline">Berikutnya yg Kosong</span>
+        </button>
+        <button type="button" id="btnFocusNext" class="md-press flex-1 sm:flex-none px-5 py-3 rounded-full md-primary text-sm font-semibold shadow-sm flex items-center justify-center gap-1.5">
+          <span>Berikutnya</span><i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SUMMARY & SYNTHESIS REPORT -->
+    <section id="viewSummary" class="hidden space-y-5">
+      <div class="rounded-[28px] md-surface-lowest p-5 sm:p-6 shadow-sm border md-border-subtle/40">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full md-primary-container mb-2">
+              <span>Laporan Pribadi</span> • <span id="summarySessionName">Refleksi Utama</span>
+            </span>
+            <h2 class="text-2xl font-extrabold tracking-tight">Ringkasan Refleksi & Arah ke Depan</h2>
+            <p id="summarySubtitle" class="text-xs sm:text-sm md-text-muted mt-1"></p>
+          </div>
+          <div class="no-print flex flex-wrap items-center gap-2">
+            <button type="button" id="btnCopyMarkdown" class="md-press px-4 py-2.5 rounded-full md-primary text-xs font-semibold flex items-center gap-1.5 shadow-xs">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i><span>Salin Teks</span>
+            </button>
+            <button type="button" id="btnPrintReport" class="md-press px-4 py-2.5 rounded-full md-secondary-container text-xs font-semibold flex items-center gap-1.5">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i><span>Cetak / PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4 pt-5 border-t md-border-subtle">
+          <div>
+            <label for="inputThemeClosing" class="block text-xs font-bold md-text-muted mb-1.5">Satu Kalimat Penutup Tahun Ini</label>
+            <textarea id="inputThemeClosing" rows="2" placeholder="Contoh: Tahun ini adalah musim belajar melepaskan kontrol dan setia pada hal-hal kecil..." class="md-textarea w-full rounded-2xl px-3.5 py-2.5 text-sm"></textarea>
+          </div>
+          <div>
+            <label for="inputCommitNext" class="block text-xs font-bold md-text-muted mb-1.5">Komitmen Utama ke Depan</label>
+            <textarea id="inputCommitNext" rows="2" placeholder="Contoh: Menjaga ritme teduh setiap pagi dan menyelesaikan satu karya bermakna..." class="md-textarea w-full rounded-2xl px-3.5 py-2.5 text-sm"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Emotional Resonance Pattern -->
+      <div class="rounded-[28px] md-surface-lowest p-5 sm:p-6 shadow-sm border md-border-subtle/40 print-break-avoid">
+        <h3 class="text-base font-bold tracking-tight mb-4 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl md-secondary-container flex items-center justify-center">
+            <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+          </span>
+          <span>Pola Nuansa Batin</span>
+        </h3>
+        <div id="moodStatsContainer" class="space-y-3"></div>
+      </div>
+
+      <!-- Starred Highlights -->
+      <div id="starredSummarySection" class="rounded-[28px] md-surface-lowest p-5 sm:p-6 shadow-sm border md-border-subtle/40 print-break-avoid">
+        <h3 class="text-base font-bold tracking-tight mb-4 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </span>
+          <span>Sorotan Utama yang Ditandai</span>
+        </h3>
+        <div id="starredSummaryList" class="space-y-3"></div>
+      </div>
+
+      <!-- Full Grouped Answers -->
+      <div id="fullSummaryList" class="space-y-4"></div>
+    </section>
+
+  </main>
+
+  <!-- M3 Expressive Bottom Navigation Bar (Mobile — Active Pill Indicator) -->
+  <nav class="no-print md:hidden fixed bottom-0 inset-x-0 z-30 md-surface-container border-t md-border-subtle bottom-nav-safe" aria-label="Navigasi bawah">
+    <div class="grid grid-cols-3 h-[72px] max-w-md mx-auto px-2">
+      <button type="button" data-nav="stages" class="nav-btn-mobile md-press flex flex-col items-center justify-center gap-1">
+        <span class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all duration-200">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </span>
+        <span class="text-[11px] font-semibold">Tahapan</span>
+      </button>
+      <button type="button" data-nav="focus" class="nav-btn-mobile md-press flex flex-col items-center justify-center gap-1">
+        <span class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all duration-200">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </span>
+        <span class="text-[11px] font-semibold">Fokus</span>
+      </button>
+      <button type="button" data-nav="summary" class="nav-btn-mobile md-press flex flex-col items-center justify-center gap-1">
+        <span class="nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all duration-200">
+          <i data-lucide="file-text" class="w-5 h-5"></i>
+        </span>
+        <span class="text-[11px] font-semibold">Ringkasan</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Native HTML <dialog> (W3C Open UI primitive) styled in M3 Expressive -->
+  <dialog id="backupModal" class="no-print md-dialog">
+    <div class="p-6 max-h-[86dvh] overflow-y-auto space-y-5">
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="text-lg font-extrabold tracking-tight">Sesi & Cadangan Data</h3>
+        <button type="button" id="btnCloseBackup" aria-label="Tutup dialog" class="md-press w-9 h-9 rounded-full md-surface-container flex items-center justify-center md-text-muted">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Multi-session Archive -->
+      <div class="space-y-3 pb-4 border-b md-border-subtle">
+        <p class="text-[11px] font-bold uppercase tracking-widest md-text-primary">Arsip Sesi / Tahun</p>
+        <p class="text-xs md-text-muted leading-relaxed">
+          Buat sesi baru untuk tahun berikutnya tanpa menghapus jawaban sesi sebelumnya. Semua tersimpan lokal di browser.
+        </p>
+        <div id="sessionListContainer" class="space-y-2 max-h-44 overflow-y-auto pr-0.5"></div>
+        <div class="flex gap-2 pt-1">
+          <input type="text" id="inputNewSessionName" maxlength="40" placeholder="Nama sesi baru (mis. Akhir Tahun 2027)" class="md-textarea flex-1 rounded-full px-4 py-2 text-xs" />
+          <button type="button" id="btnCreateSession" class="md-press px-4 py-2 rounded-full md-primary text-xs font-semibold shrink-0">
+            + Buat
+          </button>
+        </div>
+      </div>
+
+      <!-- Backup & Restore -->
+      <div class="space-y-2.5">
+        <p class="text-[11px] font-bold uppercase tracking-widest md-text-muted">Cadangan JSON (100% Privat)</p>
+        <button type="button" id="btnExportJson" class="md-press w-full py-3 px-4 rounded-full md-primary text-sm font-semibold flex items-center justify-center gap-2">
+          <i data-lucide="download" class="w-4 h-4"></i>
+          <span>Unduh Semua Sesi (.json)</span>
+        </button>
+
+        <label class="md-press w-full py-3 px-4 rounded-full md-secondary-container text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer">
+          <i data-lucide="upload" class="w-4 h-4"></i>
+          <span>Pulihkan dari File (.json)</span>
+          <input type="file" id="inputImportJson" accept=".json,application/json" class="hidden" />
+        </label>
+      </div>
+
+      <!-- Reset Active Session -->
+      <div class="pt-3 border-t md-border-subtle">
+        <div id="resetInitialBlock">
+          <button type="button" id="btnAskReset" class="md-press w-full py-2.5 px-4 rounded-full text-xs font-semibold flex items-center justify-center gap-1.5" style="color: var(--md-error);">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            <span>Kosongkan Jawaban Sesi Aktif</span>
+          </button>
+        </div>
+        <div id="resetConfirmBlock" class="hidden space-y-2.5 rounded-2xl p-3.5" style="background-color: var(--md-error-container); color: var(--md-on-error-container);">
+          <p class="text-xs font-semibold">Yakin ingin mengosongkan seluruh jawaban pada sesi aktif ini? Sesi lain tetap aman.</p>
+          <div class="flex gap-2">
+            <button type="button" id="btnCancelReset" class="md-press flex-1 py-2 rounded-full md-surface-lowest text-xs font-semibold" style="color: var(--md-on-surface);">Batal</button>
+            <button type="button" id="btnConfirmReset" class="md-press flex-1 py-2 rounded-full text-white text-xs font-semibold" style="background-color: var(--md-error);">Ya, Kosongkan</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- M3 Snackbar / Toast -->
+  <div id="toast" class="no-print fixed bottom-24 md:bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full text-xs font-semibold shadow-xl opacity-0 pointer-events-none transition-opacity duration-200 flex items-center gap-2" style="background-color: var(--md-on-surface); color: var(--md-surface);">
+    <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+    <span id="toastText">Tersimpan</span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'debriefing_yesus_sessions_v2';
+      const LEGACY_STORAGE_KEY = 'debriefing_2026_yesus_v1';
+
+      const PALETTES = [
+        { id: 'sienna', label: 'Sienna', swatch: '#8C4E23' },
+        { id: 'sage', label: 'Sage', swatch: '#36693E' },
+        { id: 'indigo', label: 'Indigo', swatch: '#4459A9' },
+        { id: 'rosewood', label: 'Rosewood', swatch: '#8B4A61' }
+      ];
+
+      const MOODS = [
+        { id: 'bersyukur', label: 'Bersyukur', emoji: '🙏', barColor: '#36693E' },
+        { id: 'tergugah', label: 'Tergugah', emoji: '💡', barColor: '#B46929' },
+        { id: 'menggelisahkan', label: 'Menggelisahkan', emoji: '🌧️', barColor: '#64748B' },
+        { id: 'melepaskan', label: 'Melepaskan', emoji: '🍃', barColor: '#2E7D73' },
+        { id: 'berharap', label: 'Berharap', emoji: '🌅', barColor: '#D97706' }
+      ];
+
+      const STAGES = [
+        {
+          id: 1,
+          short: '1. Fakta',
+          title: 'Tahap 1: Mengingat & Mengamati Fakta',
+          subtitle: 'What Happened? — Melihat perjalanan tahun ini secara jujur tanpa menghakimi terlebih dahulu.'
+        },
+        {
+          id: 2,
+          short: '2. Batin',
+          title: 'Tahap 2: Memeriksa Emosi & Kondisi Batin',
+          subtitle: 'Feelings & Inner State — Mengakui ketakutan, kelelahan, dan kesedihan yang sempat terpendam.'
+        },
+        {
+          id: 3,
+          short: '3. Nilai',
+          title: 'Tahap 3: Menilai Nilai, Prioritas & Integritas',
+          subtitle: 'Evaluation — Menimbang mana yang sungguh bernilai dibanding apa yang sekadar menyibukkan.'
+        },
+        {
+          id: 4,
+          short: '4. Makna',
+          title: 'Tahap 4: Analisis Pola & Pembelajaran',
+          subtitle: 'Analysis (So What?) — Menarik hikmah terdalam dari pengalaman dan relasi sepanjang tahun ini.'
+        },
+        {
+          id: 5,
+          short: '5. Pulih',
+          title: 'Tahap 5: Pemulihan, Pengampunan & Penutupan',
+          subtitle: 'Closure & Healing — Melepaskan penyesalan dan menerima pemulihan sebelum melangkah maju.'
+        },
+        {
+          id: 6,
+          short: '6. Arah',
+          title: 'Tahap 6: Arah, Komitmen & Langkah ke Depan',
+          subtitle: 'Action Plan (Now What?) — Mengubah refleksi menjadi keputusan realistis dan langkah iman.'
+        }
+      ];
+
+      const QUESTIONS = [
+        // Stage 1
+        {
+          id: 'q1', stage: 1,
+          quote: '“Apakah yang kamu cari?”',
+          ref: 'Yohanes 1:38',
+          prompt: 'Sepanjang tahun ini, hal apa yang paling menyita pengejaran Anda—dan apakah yang Anda kejar itu benar-benar sama dengan yang paling dibutuhkan jiwa Anda?'
+        },
+        {
+          id: 'q2', stage: 1,
+          quote: '“Apakah yang kamu percakapkan sementara kamu berjalan?”',
+          ref: 'Lukas 24:17',
+          prompt: 'Jika percakapan, keluhan, dan pikiran berulang Anda sepanjang tahun ini direkam, tema apa yang paling sering muncul di kepala Anda?'
+        },
+        {
+          id: 'q3', stage: 1,
+          quote: '“Untuk apakah kamu pergi ke padang gurun?”',
+          ref: 'Matius 11:7',
+          prompt: 'Dari berbagai proyek, aktivitas, atau komitmen besar yang Anda masuki tahun ini, ekspektasi awal apa yang mendorong Anda melangkah, dan bagaimana kenyataannya?'
+        },
+        {
+          id: 'q4', stage: 1,
+          quote: '“Sudah berapa lamakah ia mengalami ini?”',
+          ref: 'Markus 9:21',
+          prompt: 'Masalah, kebiasaan, atau beban lama apa yang ternyata masih terbawa sejak tahun-tahun sebelumnya hingga akhir tahun ini?'
+        },
+        {
+          id: 'q5', stage: 1,
+          quote: '“Berapa roti ada padamu?”',
+          ref: 'Markus 6:38',
+          prompt: 'Di luar apa yang terasa kurang, sumber daya, keterampilan, relasi, dan berkat nyata apa saja yang sebenarnya sudah ada di tangan Anda tahun ini?'
+        },
+
+        // Stage 2
+        {
+          id: 'q6', stage: 2,
+          quote: '“Mengapa engkau menangis? Siapakah yang engkau cari?”',
+          ref: 'Yohanes 20:15',
+          prompt: 'Kehilangan, kekecewaan, atau luka apa di tahun ini yang paling membekas dan mungkin belum sempat Anda bereskan dengan tuntas?'
+        },
+        {
+          id: 'q7', stage: 2,
+          quote: '“Mengapa kamu begitu takut? Mengapa kamu tidak percaya?”',
+          ref: 'Markus 4:40',
+          prompt: 'Momen "badai" mana di tahun ini yang membuat Anda paling cemas, dan ketakutan terburuk apa yang mengendalikan keputusan Anda saat itu?'
+        },
+        {
+          id: 'q8', stage: 2,
+          quote: '“Mengapa kamu terkejut dan apa sebabnya timbul keragu-raguan di dalam hatimu?”',
+          ref: 'Lukas 24:38',
+          prompt: 'Di area hidup mana keyakinan Anda paling goyah tahun ini—apakah soal arah hidup, kemampuan diri, relasi, atau penyertaan Tuhan?'
+        },
+        {
+          id: 'q9', stage: 2,
+          quote: '“Siapakah di antara kamu yang karena kekuatirannya dapat menambahkan sehasta saja pada jalan hidupnya?”',
+          ref: 'Matius 6:27',
+          prompt: 'Kekhawatiran apa sepanjang tahun ini yang menyedot paling banyak tenaga Anda, padahal ternyata tidak pernah terjadi atau berada di luar kendali Anda?'
+        },
+        {
+          id: 'q10', stage: 2,
+          quote: '“Mengapa kamu mempersoalkan hal itu dalam hatimu?”',
+          ref: 'Markus 2:8',
+          prompt: 'Pergulatan batin atau keberatan diam-diam apa yang selama ini Anda simpan sendiri tanpa pernah benar-benar Anda ungkapkan?'
+        },
+
+        // Stage 3
+        {
+          id: 'q11', stage: 3,
+          quote: '“Apa gunanya seorang memperoleh seluruh dunia tetapi kehilangan nyawanya?”',
+          ref: 'Matius 16:26',
+          prompt: 'Apakah ada pencapaian, target, atau ambisi di tahun ini yang justru membuat Anda kehilangan damai sejahtera, kesehatan, atau kedekatan dengan orang-orang terkasih?'
+        },
+        {
+          id: 'q12', stage: 3,
+          quote: '“Mengapakah engkau melihat selumbar di mata saudaramu, sedangkan balok di dalam matamu tidak engkau ketahui?”',
+          ref: 'Matius 7:3',
+          prompt: 'Dalam konflik atau gesekan yang terjadi tahun ini, bagian kesalahan atau titik buta diri sendiri mana yang selama ini paling sulit Anda akui?'
+        },
+        {
+          id: 'q13', stage: 3,
+          quote: '“Apabila kamu mengasihi orang yang mengasihi kamu, apakah upahmu?”',
+          ref: 'Matius 5:46',
+          prompt: 'Kapan terakhir kali di tahun ini Anda memilih berbuat baik, sabar, atau murah hati kepada seseorang yang sulit, tidak sejalan, atau tidak bisa membalas budi Anda?'
+        },
+        {
+          id: 'q14', stage: 3,
+          quote: '“Jika garam itu menjadi tawar, dengan apakah ia diasinkan?”',
+          ref: 'Matius 5:13',
+          prompt: 'Di bagian hidup atau pekerjaan mana Anda merasa kehilangan "rasa", semangat, atau prinsip yang dulu sangat Anda pegang teguh?'
+        },
+        {
+          id: 'q15', stage: 3,
+          quote: '“Apa yang kamu persoalkan tadi di tengah jalan?”',
+          ref: 'Markus 9:33',
+          prompt: 'Perbandingan diri, gengsi, atau dorongan ingin diakui seperti apa yang diam-diam memengaruhi sikap Anda sepanjang tahun ini?'
+        },
+        {
+          id: 'q16', stage: 3,
+          quote: '“Tidakkah kamu sanggup berjaga-jaga satu jam dengan Aku?”',
+          ref: 'Matius 26:40',
+          prompt: 'Disiplin rohani, waktu hening, atau komitmen kecil apa yang paling sering Anda tunda karena merasa terlalu sibuk atau lelah?'
+        },
+
+        // Stage 4
+        {
+          id: 'q17', stage: 4,
+          quote: '“Siapakah yang telah menjamah Aku?”',
+          ref: 'Lukas 8:45',
+          prompt: 'Di tengah rutinitas padat tahun ini, momen kecil atau kebutuhan orang di sekitar Anda mana yang sempat Anda tangkap dengan peka—dan mana yang terlewat?'
+        },
+        {
+          id: 'q18', stage: 4,
+          quote: '“Siapakah di antara ketiga orang ini, menurut pendapatmu, adalah sesama manusia dari orang yang jatuh ke tangan penyamun itu?”',
+          ref: 'Lukas 10:36',
+          prompt: 'Siapa saja "sesama" yang paling nyata Anda layani tahun ini, dan siapa pula yang hadir menolong Anda saat Anda sendiri sedang terjatuh?'
+        },
+        {
+          id: 'q19', stage: 4,
+          quote: '“Bukankah kesepuluh orang tadi semuanya telah menjadi tahir? Di manakah yang sembilan orang itu?”',
+          ref: 'Lukas 17:17',
+          prompt: 'Jawaban doa, pertolongan, atau keberhasilan apa di tahun ini yang sempat Anda nikmati, tetapi lupa Anda syukuri dengan sungguh-sungguh?'
+        },
+        {
+          id: 'q20', stage: 4,
+          quote: '“Masih jugakah kamu belum mengerti?”',
+          ref: 'Markus 8:21',
+          prompt: 'Pelajaran berulang apa yang terus-menerus muncul lewat berbagai peristiwa sepanjang tahun ini, seolah ingin memastikan Anda benar-benar menangkap pesannya?'
+        },
+        {
+          id: 'q21', stage: 4,
+          quote: '“Sebab siapakah yang lebih besar: yang duduk makan, atau yang melayani?”',
+          ref: 'Lukas 22:27',
+          prompt: 'Bagaimana cara pandang Anda tentang kepemimpinan, kesuksesan, dan pelayanan bertumbuh sepanjang tahun ini?'
+        },
+        {
+          id: 'q22', stage: 4,
+          quote: '“Tetapi apa katamu, siapakah Aku ini?”',
+          ref: 'Matius 16:15',
+          prompt: 'Berdasarkan semua yang Anda lewati sendiri tahun ini—bukan sekadar kata orang lain—siapakah Tuhan bagi Anda hari ini?'
+        },
+
+        // Stage 5
+        {
+          id: 'q23', stage: 5,
+          quote: '“Maukah engkau sembuh?”',
+          ref: 'Yohanes 5:6',
+          prompt: 'Area hidup, kebiasaan, atau luka batin mana yang sebenarnya sudah bisa dipulihkan, tetapi tanpa sadar masih Anda pertahankan karena terasa akrab?'
+        },
+        {
+          id: 'q24', stage: 5,
+          quote: '“Di manakah mereka? Tidak adakah seorang yang menghukum engkau?”',
+          ref: 'Yohanes 8:10',
+          prompt: 'Rasa bersalah atau penyesalan dari kegagalan tahun ini mana yang perlu Anda lepaskan hari ini agar tidak terus menghakimi langkah Anda?'
+        },
+        {
+          id: 'q25', stage: 5,
+          quote: '“Hai orang yang kurang percaya, mengapa engkau bimbang?”',
+          ref: 'Matius 14:31',
+          prompt: 'Di momen mana Anda sebenarnya sudah sempat melangkah dengan berani tahun ini, lalu berhenti di tengah jalan karena mengalihkan pandangan ke ombak?'
+        },
+        {
+          id: 'q26', stage: 5,
+          quote: '“Di manakah kepercayaanmu?”',
+          ref: 'Lukas 8:25',
+          prompt: 'Ketika rencana Anda tidak berjalan sesuai skenario tahun ini, pada apa atau siapa Anda ternyata paling banyak bersandar?'
+        },
+        {
+          id: 'q27', stage: 5,
+          quote: '“Simon, anak Yohanes, apakah engkau mengasihi Aku lebih dari pada mereka ini?”',
+          ref: 'Yohanes 21:15–17',
+          prompt: 'Di luar semua performa, keberhasilan, dan kegagalan Anda tahun ini, bagaimana kondisi kasih dan kedekatan Anda yang paling mendasar dengan Tuhan saat ini?'
+        },
+
+        // Stage 6
+        {
+          id: 'q28', stage: 6,
+          quote: '“Apa yang kaukehendaki supaya Aku perbuat bagimu?”',
+          ref: 'Markus 10:51',
+          prompt: 'Jika Anda harus merumuskan satu permohonan atau terobosan paling jujur dan spesifik untuk tahun depan, apakah itu?'
+        },
+        {
+          id: 'q29', stage: 6,
+          quote: '“Sebab siapakah di antara kamu yang kalau mau mendirikan sebuah menara tidak duduk dahulu membuat anggaran biayanya?”',
+          ref: 'Lukas 14:28',
+          prompt: 'Untuk target utama Anda di tahun depan, "harga" nyata apa (waktu, fokus, kebiasaan yang harus ditinggalkan, atau disiplin harian) yang perlu Anda hitung dan siapkan sejak sekarang?'
+        },
+        {
+          id: 'q30', stage: 6,
+          quote: '“Apakah kamu tidak mau pergi juga?”',
+          ref: 'Yohanes 6:67',
+          prompt: 'Komitmen, panggilan, atau relasi mana yang mungkin terasa berat tahun ini, tetapi tetap Anda pilih untuk setia menjalaninya di tahun depan?'
+        },
+        {
+          id: 'q31', stage: 6,
+          quote: '“Dapatkah kamu meminum cawan, yang harus Kuminum?”',
+          ref: 'Matius 20:22',
+          prompt: 'Tantangan atau ketidaknyamanan apa yang Anda tahu kemungkinan besar menyertai panggilan Anda di tahun depan, dan bagaimana Anda mempersiapkan mental untuk menghadapinya?'
+        },
+        {
+          id: 'q32', stage: 6,
+          quote: '“Mengapa kamu berseru kepada-Ku: Tuhan, Tuhan, padahal kamu tidak melakukan apa yang Aku katakan?”',
+          ref: 'Lukas 6:46',
+          prompt: 'Satu hal sederhana yang sebenarnya sudah lama Anda tahu harus dilakukan—namun selalu ditunda—yang ingin Anda mulai kerjakan secara konkret di minggu pertama tahun depan?'
+        },
+        {
+          id: 'q33', stage: 6,
+          quote: '“Percayakah kamu, bahwa Aku dapat melakukannya?”',
+          ref: 'Matius 9:28',
+          prompt: 'Langkah iman konkret apa yang akan Anda ambil sebagai tanda bahwa Anda memasuki tahun depan dengan pengharapan, bukan sekadar kecemasan?'
+        }
+      ];
+
+      function createEmptySession(id, name) {
+        return {
+          id,
+          name,
+          createdAt: new Date().toISOString(),
+          themeClosing: '',
+          commitNext: '',
+          entries: {}
+        };
+      }
+
+      let state = {
+        view: 'stages',
+        currentStage: 1,
+        filter: 'all',
+        focusIndex: 0,
+        darkMode: false,
+        palette: 'sienna',
+        activeSessionId: 'utama',
+        sessions: [createEmptySession('utama', 'Refleksi Utama')]
+      };
+
+      let toastTimer = null;
+
+      function getActiveSession() {
+        let found = state.sessions.find(s => s.id === state.activeSessionId);
+        if (!found) {
+          if (state.sessions.length === 0) {
+            state.sessions.push(createEmptySession('utama', 'Refleksi Utama'));
+          }
+          found = state.sessions[0];
+          state.activeSessionId = found.id;
+        }
+        return found;
+      }
+
+      function loadState() {
+        try {
+          const rawV2 = localStorage.getItem(STORAGE_KEY);
+          if (rawV2) {
+            const parsed = JSON.parse(rawV2);
+            if (parsed && typeof parsed === 'object') {
+              if (Array.isArray(parsed.sessions) && parsed.sessions.length > 0) {
+                state.sessions = parsed.sessions.map(s => ({
+                  id: String(s.id || 'utama'),
+                  name: String(s.name || 'Refleksi Utama'),
+                  createdAt: s.createdAt || new Date().toISOString(),
+                  themeClosing: typeof s.themeClosing === 'string' ? s.themeClosing : '',
+                  commitNext: typeof s.commitNext === 'string' ? s.commitNext : '',
+                  entries: s.entries && typeof s.entries === 'object' ? s.entries : {}
+                }));
+              }
+              if (typeof parsed.activeSessionId === 'string') state.activeSessionId = parsed.activeSessionId;
+              state.darkMode = Boolean(parsed.darkMode);
+              if (PALETTES.some(p => p.id === parsed.palette)) state.palette = parsed.palette;
+              if (typeof parsed.currentStage === 'number' && parsed.currentStage >= 1 && parsed.currentStage <= 6) {
+                state.currentStage = parsed.currentStage;
+              }
+              if (typeof parsed.focusIndex === 'number' && parsed.focusIndex >= 0 && parsed.focusIndex < QUESTIONS.length) {
+                state.focusIndex = parsed.focusIndex;
+              }
+              return;
+            }
+          }
+
+          const rawLegacy = localStorage.getItem(LEGACY_STORAGE_KEY);
+          if (rawLegacy) {
+            const legacy = JSON.parse(rawLegacy);
+            if (legacy && typeof legacy === 'object') {
+              const migrated = createEmptySession('utama', 'Refleksi Utama');
+              migrated.entries = legacy.entries && typeof legacy.entries === 'object' ? legacy.entries : {};
+              migrated.themeClosing = typeof legacy.theme2026 === 'string' ? legacy.theme2026 : '';
+              migrated.commitNext = typeof legacy.commit2027 === 'string' ? legacy.commit2027 : '';
+              state.sessions = [migrated];
+              state.activeSessionId = migrated.id;
+              state.darkMode = Boolean(legacy.darkMode);
+              if (typeof legacy.currentStage === 'number' && legacy.currentStage >= 1 && legacy.currentStage <= 6) {
+                state.currentStage = legacy.currentStage;
+              }
+              if (typeof legacy.focusIndex === 'number' && legacy.focusIndex >= 0 && legacy.focusIndex < QUESTIONS.length) {
+                state.focusIndex = legacy.focusIndex;
+              }
+              saveState();
+            }
+          }
+        } catch (err) {
+          // Fallback silently to in-memory state
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            sessions: state.sessions,
+            activeSessionId: state.activeSessionId,
+            darkMode: state.darkMode,
+            palette: state.palette,
+            currentStage: state.currentStage,
+            focusIndex: state.focusIndex
+          }));
+        } catch (err) {
+          // Ignore storage quota restrictions
+        }
+      }
+
+      function getEntry(qId) {
+        const session = getActiveSession();
+        if (!session.entries[qId]) {
+          session.entries[qId] = { text: '', mood: '', starred: false, updatedAt: '' };
+        }
+        return session.entries[qId];
+      }
+
+      function isAnswered(qId, sessionObj) {
+        const session = sessionObj || getActiveSession();
+        const e = session.entries[qId];
+        return Boolean(e && e.text && e.text.trim().length > 0);
+      }
+
+      function countAnswered(sessionObj) {
+        const session = sessionObj || getActiveSession();
+        return QUESTIONS.filter(q => isAnswered(q.id, session)).length;
+      }
+
+      function countStarred() {
+        const session = getActiveSession();
+        return QUESTIONS.filter(q => session.entries[q.id] && session.entries[q.id].starred).length;
+      }
+
+      function countStageAnswered(stageId) {
+        const qs = QUESTIONS.filter(q => q.stage === stageId);
+        const done = qs.filter(q => isAnswered(q.id)).length;
+        return { done, total: qs.length };
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        const text = document.getElementById('toastText');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('opacity-0', 'pointer-events-none');
+        toast.classList.add('opacity-100');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100');
+          toast.classList.add('opacity-0', 'pointer-events-none');
+        }, 2200);
+      }
+
+      function applyTheme() {
+        const html = document.documentElement;
+        html.setAttribute('data-palette', state.palette);
+        const icon = document.getElementById('themeIcon');
+        if (state.darkMode) {
+          html.classList.add('dark');
+          if (icon) icon.setAttribute('data-lucide', 'sun');
+        } else {
+          html.classList.remove('dark');
+          if (icon) icon.setAttribute('data-lucide', 'moon');
+        }
+        renderPaletteSwatches();
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderPaletteSwatches() {
+        const el = document.getElementById('paletteSwatches');
+        if (!el) return;
+        el.innerHTML = PALETTES.map(p => {
+          const active = p.id === state.palette;
+          return `
+            <button type="button" data-palette-btn="${p.id}" title="Tema ${p.label}" class="md-press inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+              active ? 'md-primary-container ring-2 ring-offset-1' : 'md-surface-lowest md-text-muted'
+            }" style="${active ? '--tw-ring-color: var(--md-primary); --tw-ring-offset-color: var(--md-surface-container-low);' : ''}">
+              <span class="w-3 h-3 rounded-full shrink-0" style="background-color: ${p.swatch};"></span>
+              <span>${p.label}</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      function updateGlobalProgress() {
+        const session = getActiveSession();
+        const done = countAnswered(session);
+        const starred = countStarred();
+        const pct = Math.round((done / QUESTIONS.length) * 100);
+
+        const bar = document.getElementById('globalProgressBar');
+        const answeredEl = document.getElementById('answeredCount');
+        const starredEl = document.getElementById('starredCount');
+        const resumeLabel = document.getElementById('resumeBtnLabel');
+        const sessionLabel = document.getElementById('activeSessionLabel');
+
+        if (bar) bar.style.width = pct + '%';
+        if (answeredEl) answeredEl.textContent = String(done);
+        if (starredEl) starredEl.textContent = String(starred);
+        if (sessionLabel) sessionLabel.textContent = session.name;
+        if (resumeLabel) {
+          if (done === 0) resumeLabel.textContent = 'Mulai Refleksi';
+          else if (done === QUESTIONS.length) resumeLabel.textContent = 'Lihat Ringkasan';
+          else resumeLabel.textContent = 'Lanjutkan';
+        }
+      }
+
+      function updateNavHighlight() {
+        document.querySelectorAll('.nav-btn').forEach(btn => {
+          const active = btn.dataset.nav === state.view;
+          btn.className = 'nav-btn md-press px-4 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 ' + (
+            active ? 'md-primary shadow-xs' : 'md-text-muted hover:opacity-80'
+          );
+        });
+
+        document.querySelectorAll('.nav-btn-mobile').forEach(btn => {
+          const active = btn.dataset.nav === state.view;
+          const pill = btn.querySelector('.nav-pill');
+          if (pill) {
+            pill.className = 'nav-pill w-16 h-8 rounded-full flex items-center justify-center transition-all duration-200 ' + (
+              active ? 'md-secondary-container' : 'md-text-muted'
+            );
+          }
+          btn.style.color = active ? 'var(--md-on-surface)' : 'var(--md-on-surface-variant)';
+        });
+      }
+
+      function renderSessionList() {
+        const container = document.getElementById('sessionListContainer');
+        if (!container) return;
+        const activeId = getActiveSession().id;
+        container.innerHTML = state.sessions.map(s => {
+          const isCurrent = s.id === activeId;
+          const done = countAnswered(s);
+          return `
+            <div class="flex items-center justify-between gap-2 p-3 rounded-2xl transition-colors ${
+              isCurrent ? 'md-primary-container' : 'md-surface-low'
+            }">
+              <button type="button" data-select-session="${escapeHtml(s.id)}" class="flex-1 text-left min-w-0">
+                <p class="text-xs font-bold truncate">${escapeHtml(s.name)} ${isCurrent ? '<span class="text-[10px] font-semibold opacity-80 ml-1">• Aktif</span>' : ''}</p>
+                <p class="text-[11px] opacity-75 mt-0.5">${done} / ${QUESTIONS.length} terjawab</p>
+              </button>
+              ${state.sessions.length > 1 ? `
+                <button type="button" data-delete-session="${escapeHtml(s.id)}" title="Hapus sesi ini" aria-label="Hapus sesi ini" class="md-press w-8 h-8 rounded-full flex items-center justify-center opacity-70 hover:opacity-100 shrink-0">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderStageTabs() {
+        const container = document.getElementById('stageTabs');
+        if (!container) return;
+        container.innerHTML = STAGES.map(s => {
+          const { done, total } = countStageAnswered(s.id);
+          const active = s.id === state.currentStage;
+          const completed = done === total;
+          return `
+            <button type="button" data-stage="${s.id}" class="stage-tab-btn md-press text-left px-3.5 py-3 transition-all ${
+              active
+                ? 'rounded-2xl md-primary shadow-sm'
+                : 'rounded-[20px] md-surface-lowest hover:opacity-90 border md-border-subtle/50'
+            }">
+              <div class="flex items-center justify-between gap-1.5">
+                <span class="text-xs font-bold truncate">${escapeHtml(s.short)}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                  active
+                    ? 'bg-white/20 text-white'
+                    : completed
+                      ? 'md-tertiary-container'
+                      : 'md-surface-container md-text-muted'
+                }">${done}/${total}</span>
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      function updateFilterChips() {
+        document.querySelectorAll('.filter-chip').forEach(btn => {
+          const active = btn.dataset.filter === state.filter;
+          btn.className = 'filter-chip md-press px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1 ' + (
+            active ? 'md-primary shadow-xs' : 'md-text-muted hover:opacity-80'
+          );
+        });
+      }
+
+      function renderStagesView() {
+        const session = getActiveSession();
+        const stageObj = STAGES.find(s => s.id === state.currentStage) || STAGES[0];
+        document.getElementById('stageTitle').textContent = stageObj.title;
+        document.getElementById('stageDesc').textContent = stageObj.subtitle;
+
+        renderStageTabs();
+        updateFilterChips();
+
+        let qs = QUESTIONS.filter(q => q.stage === state.currentStage);
+        if (state.filter === 'unanswered') {
+          qs = qs.filter(q => !isAnswered(q.id));
+        } else if (state.filter === 'starred') {
+          qs = qs.filter(q => session.entries[q.id] && session.entries[q.id].starred);
+        }
+
+        const container = document.getElementById('questionsContainer');
+        if (qs.length === 0) {
+          container.innerHTML = `
+            <div class="rounded-[28px] md-surface-low p-8 text-center space-y-3">
+              <p class="text-sm font-medium md-text-muted">Tidak ada pertanyaan yang cocok dengan filter ini di tahap ini.</p>
+              <button type="button" id="btnClearFilterInline" class="md-press px-4 py-2 rounded-full md-secondary-container text-xs font-semibold">Tampilkan Semua</button>
+            </div>
+          `;
+          const clearBtn = document.getElementById('btnClearFilterInline');
+          if (clearBtn) {
+            clearBtn.addEventListener('click', () => {
+              state.filter = 'all';
+              renderStagesView();
+            });
+          }
+        } else {
+          container.innerHTML = qs.map((q) => {
+            const globalNum = QUESTIONS.findIndex(item => item.id === q.id) + 1;
+            const entry = getEntry(q.id);
+            const answered = isAnswered(q.id);
+            const moodButtons = MOODS.map(m => {
+              const selected = entry.mood === m.id;
+              return `
+                <button type="button" data-action="mood" data-qid="${q.id}" data-mood="${m.id}" class="md-press px-3 py-1.5 rounded-full text-[11px] font-semibold transition-all ${
+                  selected ? 'md-primary-container' : 'md-surface-low md-text-muted hover:opacity-85'
+                }">${m.emoji} ${m.label}</button>
+              `;
+            }).join('');
+
+            return `
+              <article class="rounded-[28px] md-surface-lowest p-5 sm:p-6 shadow-xs border transition-all space-y-4 ${
+                answered ? 'border-transparent ring-1' : 'md-border-subtle/50'
+              }" style="${answered ? '--tw-ring-color: color-mix(in srgb, var(--md-tertiary) 45%, transparent);' : ''}">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="space-y-1.5">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full md-surface-container md-text-muted">#${globalNum}</span>
+                      <span class="text-xs font-bold md-text-primary">${escapeHtml(q.ref)}</span>
+                      ${answered ? '<span class="text-[11px] font-semibold px-2 py-0.5 rounded-full md-tertiary-container inline-flex items-center gap-1"><i data-lucide="check" class="w-3 h-3"></i>Terjawab</span>' : ''}
+                    </div>
+                    <blockquote class="quote-serif text-lg sm:text-xl font-medium leading-snug pt-0.5">${escapeHtml(q.quote)}</blockquote>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" data-action="focus-open" data-index="${globalNum - 1}" title="Buka di Mode Fokus" aria-label="Buka di Mode Fokus" class="md-press w-9 h-9 rounded-full md-surface-low flex items-center justify-center md-text-muted hover:opacity-85">
+                      <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                    </button>
+                    <button type="button" data-action="star" data-qid="${q.id}" title="Tandai Sorotan" aria-label="Tandai Sorotan" class="md-press w-9 h-9 rounded-full flex items-center justify-center transition-colors ${
+                      entry.starred
+                        ? 'bg-amber-500/15 text-amber-500'
+                        : 'md-surface-low md-text-muted hover:text-amber-500'
+                    }">
+                      <i data-lucide="star" class="w-4 h-4 ${entry.starred ? 'fill-amber-500' : ''}"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <p class="text-xs sm:text-sm md-text-muted leading-relaxed">${escapeHtml(q.prompt)}</p>
+
+                <textarea data-action="answer" data-qid="${q.id}" rows="3" placeholder="Tulis refleksi Anda di sini..." class="md-textarea w-full rounded-2xl px-4 py-3 text-sm leading-relaxed resize-y min-h-[88px]">${escapeHtml(entry.text)}</textarea>
+
+                <div class="flex flex-wrap items-center gap-1.5 pt-0.5">
+                  ${moodButtons}
+                </div>
+              </article>
+            `;
+          }).join('');
+        }
+
+        const btnPrev = document.getElementById('btnPrevStage');
+        const nextLabel = document.getElementById('nextStageLabel');
+
+        btnPrev.disabled = state.currentStage <= 1;
+        nextLabel.textContent = state.currentStage >= 6 ? 'Lihat Ringkasan' : 'Tahap Berikutnya';
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderFocusView() {
+        const q = QUESTIONS[state.focusIndex] || QUESTIONS[0];
+        const stageObj = STAGES.find(s => s.id === q.stage) || STAGES[0];
+        const entry = getEntry(q.id);
+
+        document.getElementById('focusStageBadge').textContent = stageObj.title;
+        document.getElementById('focusCounter').textContent = (state.focusIndex + 1) + ' / ' + QUESTIONS.length;
+        document.getElementById('focusQuote').textContent = q.quote;
+        document.getElementById('focusRef').textContent = q.ref;
+        document.getElementById('focusPrompt').textContent = q.prompt;
+
+        document.getElementById('focusTextarea').value = entry.text;
+
+        const starBtn = document.getElementById('btnFocusStar');
+        starBtn.className = 'md-press w-11 h-11 rounded-2xl flex items-center justify-center shrink-0 ' + (
+          entry.starred ? 'bg-amber-500/15 text-amber-500' : 'md-surface-container md-text-muted hover:text-amber-500'
+        );
+        starBtn.innerHTML = `<i data-lucide="star" class="w-5 h-5 ${entry.starred ? 'fill-amber-500' : ''}"></i>`;
+
+        const moodContainer = document.getElementById('focusMoodChips');
+        moodContainer.innerHTML = MOODS.map(m => {
+          const selected = entry.mood === m.id;
+          return `
+            <button type="button" data-focus-mood="${m.id}" class="md-press px-3.5 py-2 rounded-full text-xs font-semibold ${
+              selected ? 'md-primary-container' : 'md-surface-low md-text-muted'
+            }">${m.emoji} ${m.label}</button>
+          `;
+        }).join('');
+
+        document.getElementById('btnFocusPrev').disabled = state.focusIndex <= 0;
+        const nextBtn = document.getElementById('btnFocusNext');
+        nextBtn.innerHTML = state.focusIndex >= QUESTIONS.length - 1
+          ? '<span>Selesai & Ringkasan</span><i data-lucide="check" class="w-4 h-4"></i>'
+          : '<span>Berikutnya</span><i data-lucide="chevron-right" class="w-4 h-4"></i>';
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderSummaryView() {
+        const session = getActiveSession();
+        const done = countAnswered(session);
+        const starredQs = QUESTIONS.filter(q => session.entries[q.id] && session.entries[q.id].starred);
+
+        document.getElementById('summarySessionName').textContent = session.name;
+        document.getElementById('summarySubtitle').textContent =
+          `${done} dari ${QUESTIONS.length} pertanyaan telah direnungkan • ${starredQs.length} sorotan utama ditandai.`;
+
+        document.getElementById('inputThemeClosing').value = session.themeClosing;
+        document.getElementById('inputCommitNext').value = session.commitNext;
+
+        const moodCounts = {};
+        let totalMoods = 0;
+        QUESTIONS.forEach(q => {
+          const e = session.entries[q.id];
+          if (e && e.mood) {
+            moodCounts[e.mood] = (moodCounts[e.mood] || 0) + 1;
+            totalMoods++;
+          }
+        });
+
+        const moodStatsEl = document.getElementById('moodStatsContainer');
+        if (totalMoods === 0) {
+          moodStatsEl.innerHTML = '<p class="text-xs md-text-muted">Belum ada nuansa batin yang dipilih. Pilih tag nuansa pada kartu pertanyaan untuk melihat peta nuansa batin Anda.</p>';
+        } else {
+          moodStatsEl.innerHTML = MOODS.map(m => {
+            const count = moodCounts[m.id] || 0;
+            const pct = totalMoods > 0 ? Math.round((count / totalMoods) * 100) : 0;
+            return `
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="font-semibold">${m.emoji} ${m.label}</span>
+                  <span class="md-text-muted tabular-nums font-medium">${count} (${pct}%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full md-surface-container overflow-hidden">
+                  <div class="h-full rounded-full transition-all duration-300" style="width: ${pct}%; background-color: ${m.barColor};"></div>
+                </div>
+              </div>
+            `;
+          }).join('');
+        }
+
+        const starredEl = document.getElementById('starredSummaryList');
+        if (starredQs.length === 0) {
+          starredEl.innerHTML = '<p class="text-xs md-text-muted">Belum ada pertanyaan yang ditandai dengan ikon bintang (★).</p>';
+        } else {
+          starredEl.innerHTML = starredQs.map(q => {
+            const e = getEntry(q.id);
+            return `
+              <div class="rounded-2xl md-surface-low p-4 space-y-1.5">
+                <p class="quote-serif text-sm font-medium">${escapeHtml(q.quote)} <span class="font-sans text-xs md-text-primary font-bold">(${escapeHtml(q.ref)})</span></p>
+                <p class="text-xs sm:text-sm whitespace-pre-wrap leading-relaxed">${e.text.trim() ? escapeHtml(e.text) : '<span class="italic md-text-muted">Belum ada catatan tertulis.</span>'}</p>
+              </div>
+            `;
+          }).join('');
+        }
+
+        const fullEl = document.getElementById('fullSummaryList');
+        fullEl.innerHTML = STAGES.map(s => {
+          const stageQs = QUESTIONS.filter(q => q.stage === s.id && isAnswered(q.id));
+          if (stageQs.length === 0) {
+            return `
+              <div class="rounded-[28px] md-surface-lowest p-5 border md-border-subtle/40 print-break-avoid">
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="text-sm font-bold">${escapeHtml(s.title)}</h3>
+                  <button type="button" data-jump-stage="${s.id}" class="no-print text-xs font-bold md-text-primary hover:underline">Isi Tahap Ini →</button>
+                </div>
+                <p class="text-xs md-text-muted mt-1">Belum ada jawaban pada tahap ini.</p>
+              </div>
+            `;
+          }
+          const itemsHtml = stageQs.map(q => {
+            const e = getEntry(q.id);
+            const moodObj = MOODS.find(m => m.id === e.mood);
+            return `
+              <div class="pt-3.5 border-t md-border-subtle space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <p class="quote-serif text-sm font-medium">${escapeHtml(q.quote)} <span class="font-sans text-xs md-text-primary font-bold">(${escapeHtml(q.ref)})</span></p>
+                  ${moodObj ? `<span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full md-secondary-container">${moodObj.emoji} ${moodObj.label}</span>` : ''}
+                </div>
+                <p class="text-xs md-text-muted">${escapeHtml(q.prompt)}</p>
+                <p class="text-sm whitespace-pre-wrap leading-relaxed md-surface-low p-3.5 rounded-2xl">${escapeHtml(e.text)}</p>
+              </div>
+            `;
+          }).join('');
+
+          return `
+            <div class="rounded-[28px] md-surface-lowest p-5 sm:p-6 shadow-xs border md-border-subtle/40 space-y-3 print-break-avoid">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-sm sm:text-base font-bold">${escapeHtml(s.title)}</h3>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full md-tertiary-container">${stageQs.length} terjawab</span>
+              </div>
+              ${itemsHtml}
+            </div>
+          `;
+        }).join('');
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderView() {
+        updateGlobalProgress();
+        updateNavHighlight();
+
+        const vStages = document.getElementById('viewStages');
+        const vFocus = document.getElementById('viewFocus');
+        const vSummary = document.getElementById('viewSummary');
+        const strip = document.getElementById('overviewStrip');
+
+        vStages.classList.toggle('hidden', state.view !== 'stages');
+        vFocus.classList.toggle('hidden', state.view !== 'focus');
+        vSummary.classList.toggle('hidden', state.view !== 'summary');
+        strip.classList.toggle('hidden', state.view === 'summary');
+
+        if (state.view === 'stages') renderStagesView();
+        else if (state.view === 'focus') renderFocusView();
+        else if (state.view === 'summary') renderSummaryView();
+      }
+
+      function buildMarkdownExport() {
+        const session = getActiveSession();
+        const lines = [];
+        lines.push(`# Debriefing Tahunan (${session.name}) — 33 Pertanyaan Yesus`);
+        lines.push(`Progres: ${countAnswered(session)}/${QUESTIONS.length} pertanyaan terjawab`);
+        lines.push('');
+
+        if (session.themeClosing.trim()) {
+          lines.push('## Satu Kalimat Penutup Tahun Ini');
+          lines.push(session.themeClosing.trim());
+          lines.push('');
+        }
+        if (session.commitNext.trim()) {
+          lines.push('## Komitmen Utama ke Depan');
+          lines.push(session.commitNext.trim());
+          lines.push('');
+        }
+
+        STAGES.forEach(s => {
+          const answeredQs = QUESTIONS.filter(q => q.stage === s.id && isAnswered(q.id));
+          if (answeredQs.length === 0) return;
+          lines.push(`## ${s.title}`);
+          lines.push('');
+          answeredQs.forEach(q => {
+            const e = getEntry(q.id);
+            const moodObj = MOODS.find(m => m.id === e.mood);
+            const starMark = e.starred ? ' ★' : '';
+            const moodMark = moodObj ? ` [${moodObj.label}]` : '';
+            lines.push(`### ${q.quote} (${q.ref})${starMark}${moodMark}`);
+            lines.push(`*${q.prompt}*`);
+            lines.push('');
+            lines.push(e.text.trim());
+            lines.push('');
+          });
+        });
+
+        return lines.join('\n');
+      }
+
+      function copyTextSafe(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast('Ringkasan disalin ke clipboard');
+          }).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Ringkasan disalin ke clipboard');
+        } catch (err) {
+          showToast('Gagal menyalin otomatis');
+        }
+        document.body.removeChild(ta);
+      }
+
+      function bindEvents() {
+        document.querySelectorAll('[data-nav]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.view = btn.dataset.nav;
+            renderView();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+
+        document.getElementById('btnToggleTheme').addEventListener('click', () => {
+          state.darkMode = !state.darkMode;
+          applyTheme();
+          saveState();
+        });
+
+        document.getElementById('paletteSwatches').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-palette-btn]');
+          if (!btn) return;
+          state.palette = btn.dataset.paletteBtn;
+          applyTheme();
+          saveState();
+        });
+
+        document.getElementById('btnResumeUnanswered').addEventListener('click', () => {
+          const firstEmptyIdx = QUESTIONS.findIndex(q => !isAnswered(q.id));
+          if (firstEmptyIdx === -1) {
+            state.view = 'summary';
+          } else {
+            state.focusIndex = firstEmptyIdx;
+            state.view = 'focus';
+          }
+          saveState();
+          renderView();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.getElementById('stageTabs').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-stage]');
+          if (!btn) return;
+          state.currentStage = Number(btn.dataset.stage);
+          saveState();
+          renderStagesView();
+        });
+
+        document.querySelectorAll('.filter-chip').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.filter = btn.dataset.filter;
+            renderStagesView();
+          });
+        });
+
+        const qContainer = document.getElementById('questionsContainer');
+        qContainer.addEventListener('input', (e) => {
+          const ta = e.target.closest('textarea[data-action="answer"]');
+          if (!ta) return;
+          const qId = ta.dataset.qid;
+          const entry = getEntry(qId);
+          const wasAnswered = entry.text.trim().length > 0;
+          entry.text = ta.value;
+          entry.updatedAt = new Date().toISOString();
+          const nowAnswered = entry.text.trim().length > 0;
+          saveState();
+          updateGlobalProgress();
+          if (wasAnswered !== nowAnswered) renderStageTabs();
+        });
+
+        qContainer.addEventListener('click', (e) => {
+          const moodBtn = e.target.closest('[data-action="mood"]');
+          if (moodBtn) {
+            const entry = getEntry(moodBtn.dataset.qid);
+            entry.mood = entry.mood === moodBtn.dataset.mood ? '' : moodBtn.dataset.mood;
+            saveState();
+            renderStagesView();
+            return;
+          }
+
+          const starBtn = e.target.closest('[data-action="star"]');
+          if (starBtn) {
+            const entry = getEntry(starBtn.dataset.qid);
+            entry.starred = !entry.starred;
+            saveState();
+            updateGlobalProgress();
+            renderStagesView();
+            return;
+          }
+
+          const focusOpenBtn = e.target.closest('[data-action="focus-open"]');
+          if (focusOpenBtn) {
+            state.focusIndex = Number(focusOpenBtn.dataset.index);
+            state.view = 'focus';
+            saveState();
+            renderView();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+
+        document.getElementById('btnPrevStage').addEventListener('click', () => {
+          if (state.currentStage > 1) {
+            state.currentStage--;
+            saveState();
+            renderStagesView();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+
+        document.getElementById('btnNextStage').addEventListener('click', () => {
+          if (state.currentStage < 6) {
+            state.currentStage++;
+            saveState();
+            renderStagesView();
+          } else {
+            state.view = 'summary';
+            renderView();
+          }
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.getElementById('focusTextarea').addEventListener('input', (e) => {
+          const q = QUESTIONS[state.focusIndex];
+          if (!q) return;
+          const entry = getEntry(q.id);
+          entry.text = e.target.value;
+          entry.updatedAt = new Date().toISOString();
+          saveState();
+          updateGlobalProgress();
+        });
+
+        document.getElementById('btnFocusStar').addEventListener('click', () => {
+          const q = QUESTIONS[state.focusIndex];
+          if (!q) return;
+          const entry = getEntry(q.id);
+          entry.starred = !entry.starred;
+          saveState();
+          updateGlobalProgress();
+          renderFocusView();
+        });
+
+        document.getElementById('focusMoodChips').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-focus-mood]');
+          if (!btn) return;
+          const q = QUESTIONS[state.focusIndex];
+          if (!q) return;
+          const entry = getEntry(q.id);
+          entry.mood = entry.mood === btn.dataset.focusMood ? '' : btn.dataset.focusMood;
+          saveState();
+          renderFocusView();
+        });
+
+        document.getElementById('btnFocusPrev').addEventListener('click', () => {
+          if (state.focusIndex > 0) {
+            state.focusIndex--;
+            saveState();
+            renderFocusView();
+          }
+        });
+
+        document.getElementById('btnFocusNext').addEventListener('click', () => {
+          if (state.focusIndex < QUESTIONS.length - 1) {
+            state.focusIndex++;
+            saveState();
+            renderFocusView();
+          } else {
+            state.view = 'summary';
+            renderView();
+          }
+        });
+
+        document.getElementById('btnFocusRandom').addEventListener('click', () => {
+          const nextUnanswered = QUESTIONS.findIndex((q, idx) => idx > state.focusIndex && !isAnswered(q.id));
+          if (nextUnanswered !== -1) {
+            state.focusIndex = nextUnanswered;
+            saveState();
+            renderFocusView();
+            return;
+          }
+          const anyUnanswered = QUESTIONS.findIndex(q => !isAnswered(q.id));
+          if (anyUnanswered !== -1) {
+            state.focusIndex = anyUnanswered;
+            saveState();
+            renderFocusView();
+          } else {
+            showToast('Semua 33 pertanyaan sudah terjawab!');
+          }
+        });
+
+        document.getElementById('inputThemeClosing').addEventListener('input', (e) => {
+          getActiveSession().themeClosing = e.target.value;
+          saveState();
+        });
+
+        document.getElementById('inputCommitNext').addEventListener('input', (e) => {
+          getActiveSession().commitNext = e.target.value;
+          saveState();
+        });
+
+        document.getElementById('fullSummaryList').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-jump-stage]');
+          if (!btn) return;
+          state.currentStage = Number(btn.dataset.jumpStage);
+          state.view = 'stages';
+          saveState();
+          renderView();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.getElementById('btnCopyMarkdown').addEventListener('click', () => {
+          copyTextSafe(buildMarkdownExport());
+        });
+
+        document.getElementById('btnPrintReport').addEventListener('click', () => {
+          window.print();
+        });
+
+        // Native <dialog> modal controls
+        const dialog = document.getElementById('backupModal');
+        const resetInitial = document.getElementById('resetInitialBlock');
+        const resetConfirm = document.getElementById('resetConfirmBlock');
+
+        function openDialog() {
+          renderSessionList();
+          if (typeof dialog.showModal === 'function') {
+            if (!dialog.open) dialog.showModal();
+          } else {
+            dialog.setAttribute('open', '');
+          }
+        }
+
+        function closeDialog() {
+          if (typeof dialog.close === 'function' && dialog.open) {
+            dialog.close();
+          } else {
+            dialog.removeAttribute('open');
+          }
+          resetInitial.classList.remove('hidden');
+          resetConfirm.classList.add('hidden');
+        }
+
+        document.getElementById('btnOpenBackup').addEventListener('click', openDialog);
+        document.getElementById('btnSessionPill').addEventListener('click', openDialog);
+        document.getElementById('btnCloseBackup').addEventListener('click', closeDialog);
+        dialog.addEventListener('click', (e) => {
+          if (e.target === dialog) closeDialog();
+        });
+
+        document.getElementById('sessionListContainer').addEventListener('click', (e) => {
+          const delBtn = e.target.closest('[data-delete-session]');
+          if (delBtn) {
+            if (state.sessions.length <= 1) return;
+            const targetId = delBtn.dataset.deleteSession;
+            state.sessions = state.sessions.filter(s => s.id !== targetId);
+            if (state.activeSessionId === targetId) state.activeSessionId = state.sessions[0].id;
+            saveState();
+            renderSessionList();
+            renderView();
+            showToast('Sesi dihapus');
+            return;
+          }
+
+          const selBtn = e.target.closest('[data-select-session]');
+          if (selBtn) {
+            state.activeSessionId = selBtn.dataset.selectSession;
+            state.currentStage = 1;
+            state.focusIndex = 0;
+            saveState();
+            renderSessionList();
+            renderView();
+            closeDialog();
+            showToast('Beralih ke sesi: ' + getActiveSession().name);
+          }
+        });
+
+        document.getElementById('btnCreateSession').addEventListener('click', () => {
+          const input = document.getElementById('inputNewSessionName');
+          const name = input.value.trim();
+          if (!name) {
+            showToast('Masukkan nama sesi terlebih dahulu');
+            input.focus();
+            return;
+          }
+          const newId = 'sesi_' + Date.now();
+          state.sessions.unshift(createEmptySession(newId, name));
+          state.activeSessionId = newId;
+          state.currentStage = 1;
+          state.focusIndex = 0;
+          input.value = '';
+          saveState();
+          renderSessionList();
+          renderView();
+          closeDialog();
+          showToast('Sesi baru dibuat: ' + name);
+        });
+
+        document.getElementById('btnExportJson').addEventListener('click', () => {
+          const payload = {
+            app: 'Debriefing Tahunan — 33 Pertanyaan Yesus',
+            version: 2,
+            exportedAt: new Date().toISOString(),
+            activeSessionId: state.activeSessionId,
+            sessions: state.sessions
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'debriefing-tahunan-backup.json';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('Cadangan JSON diunduh');
+        });
+
+        document.getElementById('inputImportJson').addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result));
+              if (!parsed || typeof parsed !== 'object') {
+                showToast('Format file JSON tidak dikenali');
+                return;
+              }
+              if (Array.isArray(parsed.sessions) && parsed.sessions.length > 0) {
+                state.sessions = parsed.sessions.map(s => ({
+                  id: String(s.id || ('sesi_' + Date.now())),
+                  name: String(s.name || 'Sesi Impor'),
+                  createdAt: s.createdAt || new Date().toISOString(),
+                  themeClosing: typeof s.themeClosing === 'string' ? s.themeClosing : '',
+                  commitNext: typeof s.commitNext === 'string' ? s.commitNext : '',
+                  entries: s.entries && typeof s.entries === 'object' ? s.entries : {}
+                }));
+                state.activeSessionId = typeof parsed.activeSessionId === 'string' ? parsed.activeSessionId : state.sessions[0].id;
+              } else if (parsed.entries && typeof parsed.entries === 'object') {
+                const session = getActiveSession();
+                session.entries = parsed.entries;
+                session.themeClosing = typeof parsed.theme2026 === 'string' ? parsed.theme2026 : (parsed.themeClosing || '');
+                session.commitNext = typeof parsed.commit2027 === 'string' ? parsed.commit2027 : (parsed.commitNext || '');
+              } else {
+                showToast('Format file JSON tidak dikenali');
+                return;
+              }
+              saveState();
+              renderSessionList();
+              renderView();
+              closeDialog();
+              showToast('Data berhasil dipulihkan');
+            } catch (err) {
+              showToast('Gagal membaca file JSON');
+            }
+          };
+          reader.readAsText(file);
+          e.target.value = '';
+        });
+
+        document.getElementById('btnAskReset').addEventListener('click', () => {
+          resetInitial.classList.add('hidden');
+          resetConfirm.classList.remove('hidden');
+        });
+
+        document.getElementById('btnCancelReset').addEventListener('click', () => {
+          resetConfirm.classList.add('hidden');
+          resetInitial.classList.remove('hidden');
+        });
+
+        document.getElementById('btnConfirmReset').addEventListener('click', () => {
+          const session = getActiveSession();
+          session.entries = {};
+          session.themeClosing = '';
+          session.commitNext = '';
+          state.currentStage = 1;
+          state.focusIndex = 0;
+          saveState();
+          renderSessionList();
+          renderView();
+          closeDialog();
+          showToast('Jawaban sesi aktif telah dikosongkan');
+        });
+      }
+
+      loadState();
+      applyTheme();
+      bindEvents();
+      renderView();
+    })();
+  </script>
+</body>
+</html>
